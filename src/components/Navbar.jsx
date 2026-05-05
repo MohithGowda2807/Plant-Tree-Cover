@@ -7,10 +7,7 @@ export default function Navbar() {
 
   const navLinks = [
     { to: '/', label: 'Home', icon: '🏠' },
-    { to: '/upload', label: 'Upload', icon: '📤' },
     { to: '/explore', label: 'Explore', icon: '🗺️' },
-    { to: '/dashboard', label: 'Dashboard', icon: '📊' },
-    { to: '/admin', label: 'Admin', icon: '🔒' },
   ];
 
   return (

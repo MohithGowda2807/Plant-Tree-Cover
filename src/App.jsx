@@ -1,11 +1,8 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
-import Upload from './pages/Upload';
 import Explore from './pages/Explore';
 import TreeProfile from './pages/TreeProfile';
-import Dashboard from './pages/Dashboard';
-import Admin from './pages/Admin';
 import './App.css';
 
 export default function App() {
@@ -16,11 +13,8 @@ export default function App() {
         <main className="main-content">
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/upload" element={<Upload />} />
             <Route path="/explore" element={<Explore />} />
             <Route path="/tree/:slug" element={<TreeProfile />} />
-            <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/admin" element={<Admin />} />
           </Routes>
         </main>
         <footer className="footer">

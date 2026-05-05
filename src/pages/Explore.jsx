@@ -4,7 +4,6 @@ import L from 'leaflet';
 import { Link } from 'react-router-dom';
 import TreeCard from '../components/TreeCard';
 import FilterPanel from '../components/FilterPanel';
-import ConfidenceBadge from '../components/ConfidenceBadge';
 import { searchTrees, getApprovedTrees } from '../services/treeStore';
 import './Explore.css';
 
@@ -25,9 +24,9 @@ export default function Explore() {
   }, [filters]);
 
   const mapCenter = useMemo(() => {
-    if (trees.length === 0) return [20.5937, 78.9629];
-    const avgLat = trees.reduce((s, t) => s + t.coordinates.lat, 0) / trees.length;
-    const avgLng = trees.reduce((s, t) => s + t.coordinates.lng, 0) / trees.length;
+    if (trees.length === 0) return [12.9237, 77.4987];
+    const avgLat = trees.reduce((s, t) => s + t.lat, 0) / trees.length;
+    const avgLng = trees.reduce((s, t) => s + t.lng, 0) / trees.length;
     return [avgLat, avgLng];
   }, [trees]);
 
@@ -59,19 +58,22 @@ export default function Explore() {
           {viewMode === 'map' ? (
             <div className="explore-map-wrap">
               <MapContainer
-                center={mapCenter}
-                zoom={5}
+                center={[12.9237, 77.4987]}
+                zoom={17}
+                maxZoom={24}
                 className="explore-map"
                 scrollWheelZoom={true}
               >
                 <TileLayer
                   attribution='&copy; CARTO'
-                  url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+                  url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+                  maxZoom={24}
+                  maxNativeZoom={19}
                 />
                 {trees.map(tree => (
                   <Marker
                     key={tree.id}
-                    position={[tree.coordinates.lat, tree.coordinates.lng]}
+                    position={[tree.lat, tree.lng]}
                     icon={treeIcon}
                   >
                     <Popup>
@@ -80,10 +82,7 @@ export default function Explore() {
                         <div className="explore-popup-body">
                           <strong>{tree.commonName}</strong>
                           <em>{tree.scientificName}</em>
-                          <div style={{ margin: '4px 0' }}>
-                            <ConfidenceBadge score={tree.confidence} />
-                          </div>
-                          <Link to={`/tree/${tree.slug}`} className="explore-popup-link">
+                          <Link to={`/tree/${tree.id}`} className="explore-popup-link">
                             View Details →
                           </Link>
                         </div>

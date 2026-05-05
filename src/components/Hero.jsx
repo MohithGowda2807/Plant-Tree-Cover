@@ -31,25 +31,22 @@ export default function Hero() {
       <div className="hero-content animate-fade-in-up">
         <div className="hero-badge">
           <span className="hero-badge-dot"></span>
-          Ecological Intelligence System
+          Ecological Database
         </div>
         
         <h1 className="hero-title">
-          Smart Tree <span className="hero-gradient">Intelligence</span>
-          <br />Upload & Auto-Processing
+          RVCE Campus <span className="hero-gradient">Tree Map</span>
+          <br />Biodiversity Catalog
         </h1>
         
         <p className="hero-subtitle">
-          Upload tree images, auto-identify species with AI, explore taxonomy data, 
-          and visualize biodiversity on interactive maps. Transform raw observations 
-          into structured scientific knowledge.
+          Explore the rich tree diversity across the RVCE campus. 
+          Discover detailed profiles, medicinal benefits, and precise locations 
+          of our campus flora.
         </p>
 
         <div className="hero-actions">
-          <Link to="/upload" className="btn btn-primary btn-lg">
-            📤 Upload a Tree
-          </Link>
-          <Link to="/explore" className="btn btn-secondary btn-lg">
+          <Link to="/explore" className="btn btn-primary btn-lg">
             🗺️ Explore Map
           </Link>
         </div>
@@ -63,11 +60,6 @@ export default function Hero() {
           <div className="hero-stat">
             <span className="hero-stat-value">{stats.species}</span>
             <span className="hero-stat-label">Species Identified</span>
-          </div>
-          <div className="hero-stat-divider"></div>
-          <div className="hero-stat">
-            <span className="hero-stat-value">{stats.families}</span>
-            <span className="hero-stat-label">Plant Families</span>
           </div>
         </div>
       </div>

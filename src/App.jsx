@@ -2,6 +2,8 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import Explore from './pages/Explore';
+import Catalog from './pages/Catalog';
+import Upload from './pages/Upload';
 import TreeProfile from './pages/TreeProfile';
 import './App.css';
 
@@ -14,6 +16,8 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/explore" element={<Explore />} />
+            <Route path="/catalog" element={<Catalog />} />
+            <Route path="/upload" element={<Upload />} />
             <Route path="/tree/:slug" element={<TreeProfile />} />
           </Routes>
         </main>

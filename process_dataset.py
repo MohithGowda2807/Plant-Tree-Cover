@@ -157,6 +157,31 @@ if os.path.exists(FINAL_DOCX_JSON_PATH):
             rvce_trees.append(tree_obj)
             tree_id += 1
 
+SYNTHETIC_JSON_PATH = r"c:\Users\mohit\RVCE\4th sem\Tree-Count\data_all_all_all\NSS ☘️🌵 cover\synthetic_trees.json"
+
+if os.path.exists(SYNTHETIC_JSON_PATH):
+    with open(SYNTHETIC_JSON_PATH, "r", encoding="utf-8") as f:
+        synthetic_data = json.load(f).get("data", [])
+        
+    for tree_item in synthetic_data:
+        info = tree_item.get("synthetic_info")
+        
+        tree_obj = {
+            "id": f"synth_{tree_id}",
+            "name": info.get("plant"),
+            "scientificName": info.get("scientificName"),
+            "commonName": info.get("plant"),
+            "medicinalBenefits": info.get("benefits", []),
+            "taxonomy": info.get("taxonomy", {}),
+            "specialInfo": info.get("specialInfo", ""),
+            "lat": tree_item.get("latitude"),
+            "lng": tree_item.get("longitude"),
+            "count": tree_item.get("count", 1),
+            "image": info.get("image")
+        }
+        rvce_trees.append(tree_obj)
+        tree_id += 1
+
 js_content = "export const rvceTrees = " + json.dumps(rvce_trees, indent=2) + ";\n"
 
 with open(JS_OUTPUT_PATH, "w", encoding="utf-8") as f:

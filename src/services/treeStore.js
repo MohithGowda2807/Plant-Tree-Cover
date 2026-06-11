@@ -1,5 +1,22 @@
 import { rvceTrees } from '../data/rvceTrees';
 
+export function addTree(treeData) {
+  const id = `t${Date.now()}`;
+  const slug = treeData.commonName 
+    ? treeData.commonName.toLowerCase().replace(/[^a-z0-9]+/g, '-') 
+    : id;
+  
+  const newTree = {
+    id,
+    slug,
+    ...treeData,
+    dateAdded: new Date().toISOString()
+  };
+  
+  rvceTrees.unshift(newTree);
+  return newTree;
+}
+
 export function getAllTrees() {
   return rvceTrees;
 }

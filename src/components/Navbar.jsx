@@ -8,6 +8,8 @@ export default function Navbar() {
   const navLinks = [
     { to: '/', label: 'Home', icon: '🏠' },
     { to: '/explore', label: 'Explore', icon: '🗺️' },
+    { to: '/catalog', label: 'Catalog', icon: '📋' },
+    { to: '/upload', label: 'Upload', icon: '🌱' },
   ];
 
   return (

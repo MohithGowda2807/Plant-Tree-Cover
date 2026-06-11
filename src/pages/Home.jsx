@@ -67,7 +67,7 @@ export default function Home() {
             <h2 className="section-title">Recently Cataloged</h2>
             <p className="section-subtitle">Latest trees added to our database</p>
           </div>
-          <Link to="/explore" className="btn btn-secondary">
+          <Link to="/catalog" className="btn btn-secondary">
             View All →
           </Link>
         </div>

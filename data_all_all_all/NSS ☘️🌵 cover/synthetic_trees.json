@@ -1,0 +1,3919 @@
+{
+    "data": [
+        {
+            "plant": "Ashwagandha",
+            "latitude": 12.92286482191497,
+            "longitude": 77.49991588801412,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ashwagandha",
+                "scientificName": "Withania somnifera",
+                "benefits": [
+                    "Reduces stress and anxiety",
+                    "Increases stamina",
+                    "Anti-inflammatory"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Solanales",
+                    "family": "Solanaceae",
+                    "genus": "Withania",
+                    "species": "W. somnifera"
+                },
+                "specialInfo": "Known as 'Indian Ginseng', its roots smell like a horse, which is what its name literally means in Sanskrit.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.92243453602281,
+            "longitude": 77.50047044154326,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.923243197198472,
+            "longitude": 77.50090574717551,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.923389787539657,
+            "longitude": 77.50019124234143,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.922455946578763,
+            "longitude": 77.49835306272732,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Bougainvillea",
+            "latitude": 12.924930396637457,
+            "longitude": 77.4989105305276,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bougainvillea",
+                "scientificName": "Bougainvillea glabra",
+                "benefits": [
+                    "Ornamental landscaping",
+                    "Air quality improvement"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Caryophyllales",
+                    "family": "Nyctaginaceae",
+                    "genus": "Bougainvillea",
+                    "species": "B. glabra"
+                },
+                "specialInfo": "The brilliant colors are actually modified leaves called bracts, not the flowers themselves.",
+                "image": "/images/trees/synth_bougainvillea_glabra.jpg"
+            }
+        },
+        {
+            "plant": "Lemongrass",
+            "latitude": 12.924863247772487,
+            "longitude": 77.5018957573988,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Lemongrass",
+                "scientificName": "Cymbopogon",
+                "benefits": [
+                    "Digestive aid",
+                    "Fever reducer",
+                    "Natural mosquito repellent"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Cymbopogon",
+                    "species": "C. citratus"
+                },
+                "specialInfo": "Widely used in Asian cooking and herbal teas for its distinct citrus flavor.",
+                "image": "/images/trees/synth_cymbopogon.jpg"
+            }
+        },
+        {
+            "plant": "Mango",
+            "latitude": 12.923284918877359,
+            "longitude": 77.4983845006934,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mango",
+                "scientificName": "Mangifera indica",
+                "benefits": [
+                    "High in Vitamin C & A",
+                    "Leaves used for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Anacardiaceae",
+                    "genus": "Mangifera",
+                    "species": "M. indica"
+                },
+                "specialInfo": "Produces the 'king of fruits' and is highly revered in Indian culture.",
+                "image": "/images/trees/synth_mangifera_indica.jpg"
+            }
+        },
+        {
+            "plant": "Gulmohar",
+            "latitude": 12.924881944717765,
+            "longitude": 77.49938790253331,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Gulmohar",
+                "scientificName": "Delonix regia",
+                "benefits": [
+                    "Leaves have antibacterial activity",
+                    "Bark is used for fever"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Delonix",
+                    "species": "D. regia"
+                },
+                "specialInfo": "Known for its flamboyant red and orange flowers blooming in summer.",
+                "image": "/images/trees/synth_delonix_regia.jpg"
+            }
+        },
+        {
+            "plant": "Neem",
+            "latitude": 12.924341230200696,
+            "longitude": 77.49909344009708,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Neem",
+                "scientificName": "Azadirachta indica",
+                "benefits": [
+                    "Antifungal properties",
+                    "Dental health",
+                    "Pest repellent"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Meliaceae",
+                    "genus": "Azadirachta",
+                    "species": "A. indica"
+                },
+                "specialInfo": "In India, Neem is known as the 'Village Pharmacy'.",
+                "image": "/images/trees/synth_azadirachta_indica.jpg"
+            }
+        },
+        {
+            "plant": "Giloy",
+            "latitude": 12.922530656370222,
+            "longitude": 77.49931272588157,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Giloy",
+                "scientificName": "Tinospora cordifolia",
+                "benefits": [
+                    "Immunity booster",
+                    "Treats chronic fever",
+                    "Improves digestion"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ranunculales",
+                    "family": "Menispermaceae",
+                    "genus": "Tinospora",
+                    "species": "T. cordifolia"
+                },
+                "specialInfo": "A climbing shrub whose stem is heavily used in Ayurvedic medicine, especially during dengue outbreaks.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Giloy",
+            "latitude": 12.925136021759428,
+            "longitude": 77.4997261326659,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Giloy",
+                "scientificName": "Tinospora cordifolia",
+                "benefits": [
+                    "Immunity booster",
+                    "Treats chronic fever",
+                    "Improves digestion"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ranunculales",
+                    "family": "Menispermaceae",
+                    "genus": "Tinospora",
+                    "species": "T. cordifolia"
+                },
+                "specialInfo": "A climbing shrub whose stem is heavily used in Ayurvedic medicine, especially during dengue outbreaks.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Hibiscus",
+            "latitude": 12.923686638320136,
+            "longitude": 77.50190294721294,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Hibiscus",
+                "scientificName": "Hibiscus rosa-sinensis",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Hair care properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malvales",
+                    "family": "Malvaceae",
+                    "genus": "Hibiscus",
+                    "species": "H. rosa-sinensis"
+                },
+                "specialInfo": "The national flower of Malaysia, highly revered for its medicinal teas.",
+                "image": "/images/trees/synth_hibiscus_rosa-sinensis.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.924690094064676,
+            "longitude": 77.49837335732273,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Bamboo Grass",
+            "latitude": 12.924213062942387,
+            "longitude": 77.50146662780705,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bamboo Grass",
+                "scientificName": "Bambusa vulgaris",
+                "benefits": [
+                    "Reduces soil erosion",
+                    "Leaves used for digestive issues"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Bambusa",
+                    "species": "B. vulgaris"
+                },
+                "specialInfo": "Planted strategically near boundary walls to act as natural sound barriers against traffic.",
+                "image": "/images/trees/synth_bambusa_vulgaris.jpg"
+            }
+        },
+        {
+            "plant": "Sarpagandha",
+            "latitude": 12.924085463131716,
+            "longitude": 77.49901588107669,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Sarpagandha",
+                "scientificName": "Rauvolfia serpentina",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Treats insomnia and anxiety"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Rauvolfia",
+                    "species": "R. serpentina"
+                },
+                "specialInfo": "Contains reserpine, the world's first modern anti-hypertensive drug.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Indian Beech",
+            "latitude": 12.923164960292556,
+            "longitude": 77.50021227347713,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Indian Beech",
+                "scientificName": "Pongamia pinnata",
+                "benefits": [
+                    "Oil used for skin diseases",
+                    "Biodiesel source"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Pongamia",
+                    "species": "P. pinnata"
+                },
+                "specialInfo": "Highly resilient shade tree very common on Bangalore's streets.",
+                "image": "/images/trees/synth_pongamia_pinnata.jpg"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.925483747377175,
+            "longitude": 77.50026851714767,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.923134619374512,
+            "longitude": 77.49895767177227,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Arjun Tree",
+            "latitude": 12.923913565448258,
+            "longitude": 77.50015942333079,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Arjun Tree",
+                "scientificName": "Terminalia arjuna",
+                "benefits": [
+                    "Cardioprotective",
+                    "Bark decoction used for heart health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Combretaceae",
+                    "genus": "Terminalia",
+                    "species": "T. arjuna"
+                },
+                "specialInfo": "Its smooth, greyish-white peeling bark is its most distinctive and medicinally valuable feature.",
+                "image": "/images/trees/synth_terminalia_arjuna.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.925283085054977,
+            "longitude": 77.50084114357442,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.923870034781455,
+            "longitude": 77.50147333275787,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Sarpagandha",
+            "latitude": 12.922848867969346,
+            "longitude": 77.49961491452234,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Sarpagandha",
+                "scientificName": "Rauvolfia serpentina",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Treats insomnia and anxiety"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Rauvolfia",
+                    "species": "R. serpentina"
+                },
+                "specialInfo": "Contains reserpine, the world's first modern anti-hypertensive drug.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Amla",
+            "latitude": 12.923229785099968,
+            "longitude": 77.49931658170993,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Amla",
+                "scientificName": "Phyllanthus emblica",
+                "benefits": [
+                    "Extremely high Vitamin C",
+                    "Liver health",
+                    "Hair growth booster"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Phyllanthaceae",
+                    "genus": "Phyllanthus",
+                    "species": "P. emblica"
+                },
+                "specialInfo": "A single Amla fruit has more Vitamin C than several oranges combined.",
+                "image": "/images/trees/synth_phyllanthus_emblica.jpg"
+            }
+        },
+        {
+            "plant": "Croton",
+            "latitude": 12.923548736261063,
+            "longitude": 77.50135482828229,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Croton",
+                "scientificName": "Codiaeum variegatum",
+                "benefits": [
+                    "Visual stimulation",
+                    "Landscape diversity"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Euphorbiaceae",
+                    "genus": "Codiaeum",
+                    "species": "C. variegatum"
+                },
+                "specialInfo": "Croton colors change based on light intensity; full sun brings out deep reds and oranges.",
+                "image": "/images/trees/synth_codiaeum_variegatum.jpg"
+            }
+        },
+        {
+            "plant": "Ashwagandha",
+            "latitude": 12.922644359259351,
+            "longitude": 77.50108150233146,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ashwagandha",
+                "scientificName": "Withania somnifera",
+                "benefits": [
+                    "Reduces stress and anxiety",
+                    "Increases stamina",
+                    "Anti-inflammatory"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Solanales",
+                    "family": "Solanaceae",
+                    "genus": "Withania",
+                    "species": "W. somnifera"
+                },
+                "specialInfo": "Known as 'Indian Ginseng', its roots smell like a horse, which is what its name literally means in Sanskrit.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Ashwagandha",
+            "latitude": 12.925375548652406,
+            "longitude": 77.49897470212933,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ashwagandha",
+                "scientificName": "Withania somnifera",
+                "benefits": [
+                    "Reduces stress and anxiety",
+                    "Increases stamina",
+                    "Anti-inflammatory"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Solanales",
+                    "family": "Solanaceae",
+                    "genus": "Withania",
+                    "species": "W. somnifera"
+                },
+                "specialInfo": "Known as 'Indian Ginseng', its roots smell like a horse, which is what its name literally means in Sanskrit.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Hibiscus",
+            "latitude": 12.923486065150964,
+            "longitude": 77.49801335724845,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Hibiscus",
+                "scientificName": "Hibiscus rosa-sinensis",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Hair care properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malvales",
+                    "family": "Malvaceae",
+                    "genus": "Hibiscus",
+                    "species": "H. rosa-sinensis"
+                },
+                "specialInfo": "The national flower of Malaysia, highly revered for its medicinal teas.",
+                "image": "/images/trees/synth_hibiscus_rosa-sinensis.jpg"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.924637739324647,
+            "longitude": 77.50184071025144,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.922512611265349,
+            "longitude": 77.49975262445864,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.92308265727308,
+            "longitude": 77.49864402069909,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Mahua",
+            "latitude": 12.922823147150751,
+            "longitude": 77.50088785817877,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mahua",
+                "scientificName": "Madhuca longifolia",
+                "benefits": [
+                    "Flowers used for bronchitis",
+                    "Bark used for rheumatism"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Madhuca",
+                    "species": "M. longifolia"
+                },
+                "specialInfo": "A vital tree for indigenous tribes; the flowers are edible and fermented to make a traditional liquor.",
+                "image": "/images/trees/synth_madhuca_longifolia.jpg"
+            }
+        },
+        {
+            "plant": "Ashwagandha",
+            "latitude": 12.923225129175227,
+            "longitude": 77.49861479549699,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ashwagandha",
+                "scientificName": "Withania somnifera",
+                "benefits": [
+                    "Reduces stress and anxiety",
+                    "Increases stamina",
+                    "Anti-inflammatory"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Solanales",
+                    "family": "Solanaceae",
+                    "genus": "Withania",
+                    "species": "W. somnifera"
+                },
+                "specialInfo": "Known as 'Indian Ginseng', its roots smell like a horse, which is what its name literally means in Sanskrit.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Ixora",
+            "latitude": 12.922266280992256,
+            "longitude": 77.50057027148637,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ixora",
+                "scientificName": "Ixora coccinea",
+                "benefits": [
+                    "Used for dysentery and ulcers in Ayurveda"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Ixora",
+                    "species": "I. coccinea"
+                },
+                "specialInfo": "Often associated with Hindu worship and used in traditional garlands.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Giloy",
+            "latitude": 12.925210737015313,
+            "longitude": 77.50191196750328,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Giloy",
+                "scientificName": "Tinospora cordifolia",
+                "benefits": [
+                    "Immunity booster",
+                    "Treats chronic fever",
+                    "Improves digestion"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ranunculales",
+                    "family": "Menispermaceae",
+                    "genus": "Tinospora",
+                    "species": "T. cordifolia"
+                },
+                "specialInfo": "A climbing shrub whose stem is heavily used in Ayurvedic medicine, especially during dengue outbreaks.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.92421136453539,
+            "longitude": 77.49842020011671,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Bermuda Grass",
+            "latitude": 12.924825503783486,
+            "longitude": 77.5019482213297,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bermuda Grass",
+                "scientificName": "Cynodon dactylon",
+                "benefits": [
+                    "Juice used for bleeding disorders",
+                    "Rich in minerals"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Cynodon",
+                    "species": "C. dactylon"
+                },
+                "specialInfo": "Used across primary open lawns to manage surface water runoff.",
+                "image": "/images/trees/synth_cynodon_dactylon.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.923401567434938,
+            "longitude": 77.49898443749687,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Rain Tree",
+            "latitude": 12.922085824695918,
+            "longitude": 77.50175242850143,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Rain Tree",
+                "scientificName": "Samanea saman",
+                "benefits": [
+                    "Leaves used as a laxative",
+                    "Seeds chewed for sore throat"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Samanea",
+                    "species": "S. saman"
+                },
+                "specialInfo": "Its massive umbrella canopy naturally folds its leaves during rainy weather and evenings.",
+                "image": "/images/trees/synth_samanea_saman.jpg"
+            }
+        },
+        {
+            "plant": "Copper Pod",
+            "latitude": 12.924525166091994,
+            "longitude": 77.50108577160823,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Copper Pod",
+                "scientificName": "Peltophorum pterocarpum",
+                "benefits": [
+                    "Astringent properties",
+                    "Used for dysentery"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Peltophorum",
+                    "species": "P. pterocarpum"
+                },
+                "specialInfo": "Widely planted as an ornamental tree for its stunning yellow flowers.",
+                "image": "/images/trees/synth_peltophorum_pterocarpum.jpg"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.924843018801488,
+            "longitude": 77.49979673245586,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.92403882338161,
+            "longitude": 77.50127904023641,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.922695892053005,
+            "longitude": 77.49854731967088,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Croton",
+            "latitude": 12.922688936258668,
+            "longitude": 77.50141144628891,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Croton",
+                "scientificName": "Codiaeum variegatum",
+                "benefits": [
+                    "Visual stimulation",
+                    "Landscape diversity"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Euphorbiaceae",
+                    "genus": "Codiaeum",
+                    "species": "C. variegatum"
+                },
+                "specialInfo": "Croton colors change based on light intensity; full sun brings out deep reds and oranges.",
+                "image": "/images/trees/synth_codiaeum_variegatum.jpg"
+            }
+        },
+        {
+            "plant": "Amla",
+            "latitude": 12.924301659105895,
+            "longitude": 77.49909367986128,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Amla",
+                "scientificName": "Phyllanthus emblica",
+                "benefits": [
+                    "Extremely high Vitamin C",
+                    "Liver health",
+                    "Hair growth booster"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Phyllanthaceae",
+                    "genus": "Phyllanthus",
+                    "species": "P. emblica"
+                },
+                "specialInfo": "A single Amla fruit has more Vitamin C than several oranges combined.",
+                "image": "/images/trees/synth_phyllanthus_emblica.jpg"
+            }
+        },
+        {
+            "plant": "Bougainvillea",
+            "latitude": 12.92536354511931,
+            "longitude": 77.4997327269304,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bougainvillea",
+                "scientificName": "Bougainvillea glabra",
+                "benefits": [
+                    "Ornamental landscaping",
+                    "Air quality improvement"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Caryophyllales",
+                    "family": "Nyctaginaceae",
+                    "genus": "Bougainvillea",
+                    "species": "B. glabra"
+                },
+                "specialInfo": "The brilliant colors are actually modified leaves called bracts, not the flowers themselves.",
+                "image": "/images/trees/synth_bougainvillea_glabra.jpg"
+            }
+        },
+        {
+            "plant": "Chiku",
+            "latitude": 12.925113759786427,
+            "longitude": 77.49830524207061,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Chiku",
+                "scientificName": "Manilkara zapota",
+                "benefits": [
+                    "Rich in dietary fiber",
+                    "Vitamins A and C"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Manilkara",
+                    "species": "M. zapota"
+                },
+                "specialInfo": "The tree produces chicle, a natural latex that was the original base for chewing gum.",
+                "image": "/images/trees/synth_manilkara_zapota.jpg"
+            }
+        },
+        {
+            "plant": "Arjun Tree",
+            "latitude": 12.925254121528175,
+            "longitude": 77.50096481126108,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Arjun Tree",
+                "scientificName": "Terminalia arjuna",
+                "benefits": [
+                    "Cardioprotective",
+                    "Bark decoction used for heart health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Combretaceae",
+                    "genus": "Terminalia",
+                    "species": "T. arjuna"
+                },
+                "specialInfo": "Its smooth, greyish-white peeling bark is its most distinctive and medicinally valuable feature.",
+                "image": "/images/trees/synth_terminalia_arjuna.jpg"
+            }
+        },
+        {
+            "plant": "Neem",
+            "latitude": 12.92337965620063,
+            "longitude": 77.49886794582882,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Neem",
+                "scientificName": "Azadirachta indica",
+                "benefits": [
+                    "Antifungal properties",
+                    "Dental health",
+                    "Pest repellent"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Meliaceae",
+                    "genus": "Azadirachta",
+                    "species": "A. indica"
+                },
+                "specialInfo": "In India, Neem is known as the 'Village Pharmacy'.",
+                "image": "/images/trees/synth_azadirachta_indica.jpg"
+            }
+        },
+        {
+            "plant": "Mango",
+            "latitude": 12.924058961685466,
+            "longitude": 77.50035577317377,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mango",
+                "scientificName": "Mangifera indica",
+                "benefits": [
+                    "High in Vitamin C & A",
+                    "Leaves used for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Anacardiaceae",
+                    "genus": "Mangifera",
+                    "species": "M. indica"
+                },
+                "specialInfo": "Produces the 'king of fruits' and is highly revered in Indian culture.",
+                "image": "/images/trees/synth_mangifera_indica.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.923779265015297,
+            "longitude": 77.50030893559396,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.92295342082563,
+            "longitude": 77.49979702958298,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.92477093836148,
+            "longitude": 77.49879402609706,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Bougainvillea",
+            "latitude": 12.922352339501467,
+            "longitude": 77.5016447213257,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bougainvillea",
+                "scientificName": "Bougainvillea glabra",
+                "benefits": [
+                    "Ornamental landscaping",
+                    "Air quality improvement"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Caryophyllales",
+                    "family": "Nyctaginaceae",
+                    "genus": "Bougainvillea",
+                    "species": "B. glabra"
+                },
+                "specialInfo": "The brilliant colors are actually modified leaves called bracts, not the flowers themselves.",
+                "image": "/images/trees/synth_bougainvillea_glabra.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.924054123316145,
+            "longitude": 77.50015718442489,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.924624092238195,
+            "longitude": 77.50058043706213,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Bougainvillea",
+            "latitude": 12.92373026732186,
+            "longitude": 77.5014884415416,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bougainvillea",
+                "scientificName": "Bougainvillea glabra",
+                "benefits": [
+                    "Ornamental landscaping",
+                    "Air quality improvement"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Caryophyllales",
+                    "family": "Nyctaginaceae",
+                    "genus": "Bougainvillea",
+                    "species": "B. glabra"
+                },
+                "specialInfo": "The brilliant colors are actually modified leaves called bracts, not the flowers themselves.",
+                "image": "/images/trees/synth_bougainvillea_glabra.jpg"
+            }
+        },
+        {
+            "plant": "Golden Dewdrop",
+            "latitude": 12.922991842783555,
+            "longitude": 77.50045069491726,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Golden Dewdrop",
+                "scientificName": "Duranta erecta",
+                "benefits": [
+                    "Ornamental hedge",
+                    "Attracts butterflies and bees"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Lamiales",
+                    "family": "Verbenaceae",
+                    "genus": "Duranta",
+                    "species": "D. erecta"
+                },
+                "specialInfo": "Features beautiful purple flowers and toxic golden-yellow berries.",
+                "image": "/images/trees/synth_duranta_erecta.jpg"
+            }
+        },
+        {
+            "plant": "Mahua",
+            "latitude": 12.92303161311885,
+            "longitude": 77.50172799312726,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mahua",
+                "scientificName": "Madhuca longifolia",
+                "benefits": [
+                    "Flowers used for bronchitis",
+                    "Bark used for rheumatism"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Madhuca",
+                    "species": "M. longifolia"
+                },
+                "specialInfo": "A vital tree for indigenous tribes; the flowers are edible and fermented to make a traditional liquor.",
+                "image": "/images/trees/synth_madhuca_longifolia.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.92266402066119,
+            "longitude": 77.49927085473986,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Sarpagandha",
+            "latitude": 12.922821265840994,
+            "longitude": 77.50034464415297,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Sarpagandha",
+                "scientificName": "Rauvolfia serpentina",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Treats insomnia and anxiety"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Rauvolfia",
+                    "species": "R. serpentina"
+                },
+                "specialInfo": "Contains reserpine, the world's first modern anti-hypertensive drug.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Amla",
+            "latitude": 12.92307407439484,
+            "longitude": 77.49930899167879,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Amla",
+                "scientificName": "Phyllanthus emblica",
+                "benefits": [
+                    "Extremely high Vitamin C",
+                    "Liver health",
+                    "Hair growth booster"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Phyllanthaceae",
+                    "genus": "Phyllanthus",
+                    "species": "P. emblica"
+                },
+                "specialInfo": "A single Amla fruit has more Vitamin C than several oranges combined.",
+                "image": "/images/trees/synth_phyllanthus_emblica.jpg"
+            }
+        },
+        {
+            "plant": "Chiku",
+            "latitude": 12.923752851676355,
+            "longitude": 77.49989622077634,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Chiku",
+                "scientificName": "Manilkara zapota",
+                "benefits": [
+                    "Rich in dietary fiber",
+                    "Vitamins A and C"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Manilkara",
+                    "species": "M. zapota"
+                },
+                "specialInfo": "The tree produces chicle, a natural latex that was the original base for chewing gum.",
+                "image": "/images/trees/synth_manilkara_zapota.jpg"
+            }
+        },
+        {
+            "plant": "Aloe Vera",
+            "latitude": 12.924283198070013,
+            "longitude": 77.49917187737768,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Aloe Vera",
+                "scientificName": "Aloe barbadensis",
+                "benefits": [
+                    "Soothes burns",
+                    "Improves digestive health",
+                    "Skin care"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Asparagales",
+                    "family": "Asphodelaceae",
+                    "genus": "Aloe",
+                    "species": "A. barbadensis"
+                },
+                "specialInfo": "The gel inside the leaves contains over 75 active constituents including vitamins, enzymes, and minerals.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Arjun Tree",
+            "latitude": 12.924081482887583,
+            "longitude": 77.50163898224817,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Arjun Tree",
+                "scientificName": "Terminalia arjuna",
+                "benefits": [
+                    "Cardioprotective",
+                    "Bark decoction used for heart health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Combretaceae",
+                    "genus": "Terminalia",
+                    "species": "T. arjuna"
+                },
+                "specialInfo": "Its smooth, greyish-white peeling bark is its most distinctive and medicinally valuable feature.",
+                "image": "/images/trees/synth_terminalia_arjuna.jpg"
+            }
+        },
+        {
+            "plant": "Lemongrass",
+            "latitude": 12.924748691164616,
+            "longitude": 77.50128813603267,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Lemongrass",
+                "scientificName": "Cymbopogon",
+                "benefits": [
+                    "Digestive aid",
+                    "Fever reducer",
+                    "Natural mosquito repellent"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Cymbopogon",
+                    "species": "C. citratus"
+                },
+                "specialInfo": "Widely used in Asian cooking and herbal teas for its distinct citrus flavor.",
+                "image": "/images/trees/synth_cymbopogon.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.922726228684345,
+            "longitude": 77.49899907385641,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.922747168680877,
+            "longitude": 77.49992371324329,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Kadam",
+            "latitude": 12.924554906719894,
+            "longitude": 77.49878889518031,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Kadam",
+                "scientificName": "Neolamarckia cadamba",
+                "benefits": [
+                    "Used for blood-related diseases",
+                    "Fever reducer"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Neolamarckia",
+                    "species": "N. cadamba"
+                },
+                "specialInfo": "Flowers are offered to deities in Hindu temples and signify the advent of monsoons.",
+                "image": "/images/trees/synth_neolamarckia_cadamba.jpg"
+            }
+        },
+        {
+            "plant": "Ixora",
+            "latitude": 12.923174873537482,
+            "longitude": 77.49946862190096,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ixora",
+                "scientificName": "Ixora coccinea",
+                "benefits": [
+                    "Used for dysentery and ulcers in Ayurveda"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Ixora",
+                    "species": "I. coccinea"
+                },
+                "specialInfo": "Often associated with Hindu worship and used in traditional garlands.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Chiku",
+            "latitude": 12.92489561713845,
+            "longitude": 77.4990017694588,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Chiku",
+                "scientificName": "Manilkara zapota",
+                "benefits": [
+                    "Rich in dietary fiber",
+                    "Vitamins A and C"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Manilkara",
+                    "species": "M. zapota"
+                },
+                "specialInfo": "The tree produces chicle, a natural latex that was the original base for chewing gum.",
+                "image": "/images/trees/synth_manilkara_zapota.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.922468032459845,
+            "longitude": 77.49887653873884,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.923239874926315,
+            "longitude": 77.4995902544994,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Rain Tree",
+            "latitude": 12.923428099455425,
+            "longitude": 77.50111284411106,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Rain Tree",
+                "scientificName": "Samanea saman",
+                "benefits": [
+                    "Leaves used as a laxative",
+                    "Seeds chewed for sore throat"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Samanea",
+                    "species": "S. saman"
+                },
+                "specialInfo": "Its massive umbrella canopy naturally folds its leaves during rainy weather and evenings.",
+                "image": "/images/trees/synth_samanea_saman.jpg"
+            }
+        },
+        {
+            "plant": "Croton",
+            "latitude": 12.925461786773738,
+            "longitude": 77.49975061785993,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Croton",
+                "scientificName": "Codiaeum variegatum",
+                "benefits": [
+                    "Visual stimulation",
+                    "Landscape diversity"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Euphorbiaceae",
+                    "genus": "Codiaeum",
+                    "species": "C. variegatum"
+                },
+                "specialInfo": "Croton colors change based on light intensity; full sun brings out deep reds and oranges.",
+                "image": "/images/trees/synth_codiaeum_variegatum.jpg"
+            }
+        },
+        {
+            "plant": "Jamun",
+            "latitude": 12.922366110894217,
+            "longitude": 77.50152211790116,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Jamun",
+                "scientificName": "Syzygium cumini",
+                "benefits": [
+                    "Controls blood sugar",
+                    "Treats digestive disorders"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Myrtaceae",
+                    "genus": "Syzygium",
+                    "species": "S. cumini"
+                },
+                "specialInfo": "Jamun fruit is notoriously astringent and temporarily stains the tongue a deep purple color when eaten.",
+                "image": "/images/trees/synth_syzygium_cumini.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.925006280541362,
+            "longitude": 77.49978441136724,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Croton",
+            "latitude": 12.924955213809985,
+            "longitude": 77.49819700279407,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Croton",
+                "scientificName": "Codiaeum variegatum",
+                "benefits": [
+                    "Visual stimulation",
+                    "Landscape diversity"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Euphorbiaceae",
+                    "genus": "Codiaeum",
+                    "species": "C. variegatum"
+                },
+                "specialInfo": "Croton colors change based on light intensity; full sun brings out deep reds and oranges.",
+                "image": "/images/trees/synth_codiaeum_variegatum.jpg"
+            }
+        },
+        {
+            "plant": "Arjun Tree",
+            "latitude": 12.925343302645132,
+            "longitude": 77.50138059290552,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Arjun Tree",
+                "scientificName": "Terminalia arjuna",
+                "benefits": [
+                    "Cardioprotective",
+                    "Bark decoction used for heart health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Combretaceae",
+                    "genus": "Terminalia",
+                    "species": "T. arjuna"
+                },
+                "specialInfo": "Its smooth, greyish-white peeling bark is its most distinctive and medicinally valuable feature.",
+                "image": "/images/trees/synth_terminalia_arjuna.jpg"
+            }
+        },
+        {
+            "plant": "Ashwagandha",
+            "latitude": 12.924969244679335,
+            "longitude": 77.50189641462882,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ashwagandha",
+                "scientificName": "Withania somnifera",
+                "benefits": [
+                    "Reduces stress and anxiety",
+                    "Increases stamina",
+                    "Anti-inflammatory"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Solanales",
+                    "family": "Solanaceae",
+                    "genus": "Withania",
+                    "species": "W. somnifera"
+                },
+                "specialInfo": "Known as 'Indian Ginseng', its roots smell like a horse, which is what its name literally means in Sanskrit.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Jamun",
+            "latitude": 12.924401917305959,
+            "longitude": 77.50067922777531,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Jamun",
+                "scientificName": "Syzygium cumini",
+                "benefits": [
+                    "Controls blood sugar",
+                    "Treats digestive disorders"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Myrtaceae",
+                    "genus": "Syzygium",
+                    "species": "S. cumini"
+                },
+                "specialInfo": "Jamun fruit is notoriously astringent and temporarily stains the tongue a deep purple color when eaten.",
+                "image": "/images/trees/synth_syzygium_cumini.jpg"
+            }
+        },
+        {
+            "plant": "Hibiscus",
+            "latitude": 12.924673820409575,
+            "longitude": 77.49916696155721,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Hibiscus",
+                "scientificName": "Hibiscus rosa-sinensis",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Hair care properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malvales",
+                    "family": "Malvaceae",
+                    "genus": "Hibiscus",
+                    "species": "H. rosa-sinensis"
+                },
+                "specialInfo": "The national flower of Malaysia, highly revered for its medicinal teas.",
+                "image": "/images/trees/synth_hibiscus_rosa-sinensis.jpg"
+            }
+        },
+        {
+            "plant": "Rain Tree",
+            "latitude": 12.922091190867803,
+            "longitude": 77.50072420037856,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Rain Tree",
+                "scientificName": "Samanea saman",
+                "benefits": [
+                    "Leaves used as a laxative",
+                    "Seeds chewed for sore throat"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Samanea",
+                    "species": "S. saman"
+                },
+                "specialInfo": "Its massive umbrella canopy naturally folds its leaves during rainy weather and evenings.",
+                "image": "/images/trees/synth_samanea_saman.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.924958048280269,
+            "longitude": 77.49818047112649,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.923648760801447,
+            "longitude": 77.49837399247157,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.922594180371295,
+            "longitude": 77.50133965386107,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Hibiscus",
+            "latitude": 12.924667916636608,
+            "longitude": 77.4985523354279,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Hibiscus",
+                "scientificName": "Hibiscus rosa-sinensis",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Hair care properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malvales",
+                    "family": "Malvaceae",
+                    "genus": "Hibiscus",
+                    "species": "H. rosa-sinensis"
+                },
+                "specialInfo": "The national flower of Malaysia, highly revered for its medicinal teas.",
+                "image": "/images/trees/synth_hibiscus_rosa-sinensis.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.923704771619185,
+            "longitude": 77.50035966097609,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Rain Tree",
+            "latitude": 12.925463780556065,
+            "longitude": 77.49991789104968,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Rain Tree",
+                "scientificName": "Samanea saman",
+                "benefits": [
+                    "Leaves used as a laxative",
+                    "Seeds chewed for sore throat"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Samanea",
+                    "species": "S. saman"
+                },
+                "specialInfo": "Its massive umbrella canopy naturally folds its leaves during rainy weather and evenings.",
+                "image": "/images/trees/synth_samanea_saman.jpg"
+            }
+        },
+        {
+            "plant": "Croton",
+            "latitude": 12.922723614963653,
+            "longitude": 77.50110727621207,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Croton",
+                "scientificName": "Codiaeum variegatum",
+                "benefits": [
+                    "Visual stimulation",
+                    "Landscape diversity"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Euphorbiaceae",
+                    "genus": "Codiaeum",
+                    "species": "C. variegatum"
+                },
+                "specialInfo": "Croton colors change based on light intensity; full sun brings out deep reds and oranges.",
+                "image": "/images/trees/synth_codiaeum_variegatum.jpg"
+            }
+        },
+        {
+            "plant": "Gulmohar",
+            "latitude": 12.924774823819819,
+            "longitude": 77.50184168032807,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Gulmohar",
+                "scientificName": "Delonix regia",
+                "benefits": [
+                    "Leaves have antibacterial activity",
+                    "Bark is used for fever"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Delonix",
+                    "species": "D. regia"
+                },
+                "specialInfo": "Known for its flamboyant red and orange flowers blooming in summer.",
+                "image": "/images/trees/synth_delonix_regia.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.923615938423257,
+            "longitude": 77.49902137000673,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Jamun",
+            "latitude": 12.922653850226066,
+            "longitude": 77.49835991561976,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Jamun",
+                "scientificName": "Syzygium cumini",
+                "benefits": [
+                    "Controls blood sugar",
+                    "Treats digestive disorders"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Myrtaceae",
+                    "genus": "Syzygium",
+                    "species": "S. cumini"
+                },
+                "specialInfo": "Jamun fruit is notoriously astringent and temporarily stains the tongue a deep purple color when eaten.",
+                "image": "/images/trees/synth_syzygium_cumini.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.924597050514139,
+            "longitude": 77.501493275754,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.924431709351351,
+            "longitude": 77.49884554536484,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Sarpagandha",
+            "latitude": 12.9222891728402,
+            "longitude": 77.50088749565909,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Sarpagandha",
+                "scientificName": "Rauvolfia serpentina",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Treats insomnia and anxiety"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Rauvolfia",
+                    "species": "R. serpentina"
+                },
+                "specialInfo": "Contains reserpine, the world's first modern anti-hypertensive drug.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Giloy",
+            "latitude": 12.924387056506626,
+            "longitude": 77.49980708361636,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Giloy",
+                "scientificName": "Tinospora cordifolia",
+                "benefits": [
+                    "Immunity booster",
+                    "Treats chronic fever",
+                    "Improves digestion"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ranunculales",
+                    "family": "Menispermaceae",
+                    "genus": "Tinospora",
+                    "species": "T. cordifolia"
+                },
+                "specialInfo": "A climbing shrub whose stem is heavily used in Ayurvedic medicine, especially during dengue outbreaks.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Aloe Vera",
+            "latitude": 12.92482758415912,
+            "longitude": 77.49862024152496,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Aloe Vera",
+                "scientificName": "Aloe barbadensis",
+                "benefits": [
+                    "Soothes burns",
+                    "Improves digestive health",
+                    "Skin care"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Asparagales",
+                    "family": "Asphodelaceae",
+                    "genus": "Aloe",
+                    "species": "A. barbadensis"
+                },
+                "specialInfo": "The gel inside the leaves contains over 75 active constituents including vitamins, enzymes, and minerals.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.922080210616102,
+            "longitude": 77.49803412295302,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Rain Tree",
+            "latitude": 12.923236175769492,
+            "longitude": 77.50140670344076,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Rain Tree",
+                "scientificName": "Samanea saman",
+                "benefits": [
+                    "Leaves used as a laxative",
+                    "Seeds chewed for sore throat"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Samanea",
+                    "species": "S. saman"
+                },
+                "specialInfo": "Its massive umbrella canopy naturally folds its leaves during rainy weather and evenings.",
+                "image": "/images/trees/synth_samanea_saman.jpg"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.92433143370066,
+            "longitude": 77.49962603112094,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Gulmohar",
+            "latitude": 12.924193267765835,
+            "longitude": 77.49941518494961,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Gulmohar",
+                "scientificName": "Delonix regia",
+                "benefits": [
+                    "Leaves have antibacterial activity",
+                    "Bark is used for fever"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Delonix",
+                    "species": "D. regia"
+                },
+                "specialInfo": "Known for its flamboyant red and orange flowers blooming in summer.",
+                "image": "/images/trees/synth_delonix_regia.jpg"
+            }
+        },
+        {
+            "plant": "Bael",
+            "latitude": 12.923437468476374,
+            "longitude": 77.50055459739087,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bael",
+                "scientificName": "Aegle marmelos",
+                "benefits": [
+                    "Cures diarrhea",
+                    "Antimicrobial",
+                    "Balances blood sugar"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Rutaceae",
+                    "genus": "Aegle",
+                    "species": "A. marmelos"
+                },
+                "specialInfo": "The trifoliate leaves are essential in the worship of Lord Shiva.",
+                "image": "/images/trees/synth_aegle_marmelos.jpg"
+            }
+        },
+        {
+            "plant": "Mango",
+            "latitude": 12.925191159045857,
+            "longitude": 77.50146082484181,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mango",
+                "scientificName": "Mangifera indica",
+                "benefits": [
+                    "High in Vitamin C & A",
+                    "Leaves used for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Anacardiaceae",
+                    "genus": "Mangifera",
+                    "species": "M. indica"
+                },
+                "specialInfo": "Produces the 'king of fruits' and is highly revered in Indian culture.",
+                "image": "/images/trees/synth_mangifera_indica.jpg"
+            }
+        },
+        {
+            "plant": "Croton",
+            "latitude": 12.922050462624219,
+            "longitude": 77.49872643749227,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Croton",
+                "scientificName": "Codiaeum variegatum",
+                "benefits": [
+                    "Visual stimulation",
+                    "Landscape diversity"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Euphorbiaceae",
+                    "genus": "Codiaeum",
+                    "species": "C. variegatum"
+                },
+                "specialInfo": "Croton colors change based on light intensity; full sun brings out deep reds and oranges.",
+                "image": "/images/trees/synth_codiaeum_variegatum.jpg"
+            }
+        },
+        {
+            "plant": "Bougainvillea",
+            "latitude": 12.924837912165453,
+            "longitude": 77.50159904115921,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bougainvillea",
+                "scientificName": "Bougainvillea glabra",
+                "benefits": [
+                    "Ornamental landscaping",
+                    "Air quality improvement"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Caryophyllales",
+                    "family": "Nyctaginaceae",
+                    "genus": "Bougainvillea",
+                    "species": "B. glabra"
+                },
+                "specialInfo": "The brilliant colors are actually modified leaves called bracts, not the flowers themselves.",
+                "image": "/images/trees/synth_bougainvillea_glabra.jpg"
+            }
+        },
+        {
+            "plant": "Bamboo Grass",
+            "latitude": 12.925321220397645,
+            "longitude": 77.4999781554778,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bamboo Grass",
+                "scientificName": "Bambusa vulgaris",
+                "benefits": [
+                    "Reduces soil erosion",
+                    "Leaves used for digestive issues"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Bambusa",
+                    "species": "B. vulgaris"
+                },
+                "specialInfo": "Planted strategically near boundary walls to act as natural sound barriers against traffic.",
+                "image": "/images/trees/synth_bambusa_vulgaris.jpg"
+            }
+        },
+        {
+            "plant": "Copper Pod",
+            "latitude": 12.92300177920958,
+            "longitude": 77.50026196028878,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Copper Pod",
+                "scientificName": "Peltophorum pterocarpum",
+                "benefits": [
+                    "Astringent properties",
+                    "Used for dysentery"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Peltophorum",
+                    "species": "P. pterocarpum"
+                },
+                "specialInfo": "Widely planted as an ornamental tree for its stunning yellow flowers.",
+                "image": "/images/trees/synth_peltophorum_pterocarpum.jpg"
+            }
+        },
+        {
+            "plant": "Mango",
+            "latitude": 12.923430313376844,
+            "longitude": 77.50115486094221,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mango",
+                "scientificName": "Mangifera indica",
+                "benefits": [
+                    "High in Vitamin C & A",
+                    "Leaves used for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Anacardiaceae",
+                    "genus": "Mangifera",
+                    "species": "M. indica"
+                },
+                "specialInfo": "Produces the 'king of fruits' and is highly revered in Indian culture.",
+                "image": "/images/trees/synth_mangifera_indica.jpg"
+            }
+        },
+        {
+            "plant": "Indian Beech",
+            "latitude": 12.923611127067103,
+            "longitude": 77.4980939974909,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Indian Beech",
+                "scientificName": "Pongamia pinnata",
+                "benefits": [
+                    "Oil used for skin diseases",
+                    "Biodiesel source"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Pongamia",
+                    "species": "P. pinnata"
+                },
+                "specialInfo": "Highly resilient shade tree very common on Bangalore's streets.",
+                "image": "/images/trees/synth_pongamia_pinnata.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.92495926775368,
+            "longitude": 77.50031976490112,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Bamboo Grass",
+            "latitude": 12.922609042430958,
+            "longitude": 77.49845627715933,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bamboo Grass",
+                "scientificName": "Bambusa vulgaris",
+                "benefits": [
+                    "Reduces soil erosion",
+                    "Leaves used for digestive issues"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Bambusa",
+                    "species": "B. vulgaris"
+                },
+                "specialInfo": "Planted strategically near boundary walls to act as natural sound barriers against traffic.",
+                "image": "/images/trees/synth_bambusa_vulgaris.jpg"
+            }
+        },
+        {
+            "plant": "Copper Pod",
+            "latitude": 12.92326316341777,
+            "longitude": 77.50019276193336,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Copper Pod",
+                "scientificName": "Peltophorum pterocarpum",
+                "benefits": [
+                    "Astringent properties",
+                    "Used for dysentery"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Peltophorum",
+                    "species": "P. pterocarpum"
+                },
+                "specialInfo": "Widely planted as an ornamental tree for its stunning yellow flowers.",
+                "image": "/images/trees/synth_peltophorum_pterocarpum.jpg"
+            }
+        },
+        {
+            "plant": "Kadam",
+            "latitude": 12.925033288035614,
+            "longitude": 77.49837645343563,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Kadam",
+                "scientificName": "Neolamarckia cadamba",
+                "benefits": [
+                    "Used for blood-related diseases",
+                    "Fever reducer"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Neolamarckia",
+                    "species": "N. cadamba"
+                },
+                "specialInfo": "Flowers are offered to deities in Hindu temples and signify the advent of monsoons.",
+                "image": "/images/trees/synth_neolamarckia_cadamba.jpg"
+            }
+        },
+        {
+            "plant": "Hibiscus",
+            "latitude": 12.922783824209562,
+            "longitude": 77.49834379252898,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Hibiscus",
+                "scientificName": "Hibiscus rosa-sinensis",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Hair care properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malvales",
+                    "family": "Malvaceae",
+                    "genus": "Hibiscus",
+                    "species": "H. rosa-sinensis"
+                },
+                "specialInfo": "The national flower of Malaysia, highly revered for its medicinal teas.",
+                "image": "/images/trees/synth_hibiscus_rosa-sinensis.jpg"
+            }
+        },
+        {
+            "plant": "Kadam",
+            "latitude": 12.924722243679586,
+            "longitude": 77.50080680871018,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Kadam",
+                "scientificName": "Neolamarckia cadamba",
+                "benefits": [
+                    "Used for blood-related diseases",
+                    "Fever reducer"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Neolamarckia",
+                    "species": "N. cadamba"
+                },
+                "specialInfo": "Flowers are offered to deities in Hindu temples and signify the advent of monsoons.",
+                "image": "/images/trees/synth_neolamarckia_cadamba.jpg"
+            }
+        },
+        {
+            "plant": "Sarpagandha",
+            "latitude": 12.924322269167526,
+            "longitude": 77.49855553167875,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Sarpagandha",
+                "scientificName": "Rauvolfia serpentina",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Treats insomnia and anxiety"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Rauvolfia",
+                    "species": "R. serpentina"
+                },
+                "specialInfo": "Contains reserpine, the world's first modern anti-hypertensive drug.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Sarpagandha",
+            "latitude": 12.923472574083346,
+            "longitude": 77.50134175516588,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Sarpagandha",
+                "scientificName": "Rauvolfia serpentina",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Treats insomnia and anxiety"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Rauvolfia",
+                    "species": "R. serpentina"
+                },
+                "specialInfo": "Contains reserpine, the world's first modern anti-hypertensive drug.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.924204434136524,
+            "longitude": 77.49848315831618,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Indian Beech",
+            "latitude": 12.92486042760006,
+            "longitude": 77.50027153409437,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Indian Beech",
+                "scientificName": "Pongamia pinnata",
+                "benefits": [
+                    "Oil used for skin diseases",
+                    "Biodiesel source"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Pongamia",
+                    "species": "P. pinnata"
+                },
+                "specialInfo": "Highly resilient shade tree very common on Bangalore's streets.",
+                "image": "/images/trees/synth_pongamia_pinnata.jpg"
+            }
+        },
+        {
+            "plant": "Bermuda Grass",
+            "latitude": 12.923602395874902,
+            "longitude": 77.49865632140367,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bermuda Grass",
+                "scientificName": "Cynodon dactylon",
+                "benefits": [
+                    "Juice used for bleeding disorders",
+                    "Rich in minerals"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Cynodon",
+                    "species": "C. dactylon"
+                },
+                "specialInfo": "Used across primary open lawns to manage surface water runoff.",
+                "image": "/images/trees/synth_cynodon_dactylon.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.925424307751602,
+            "longitude": 77.49913750416289,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Golden Dewdrop",
+            "latitude": 12.922801949348852,
+            "longitude": 77.50198617471172,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Golden Dewdrop",
+                "scientificName": "Duranta erecta",
+                "benefits": [
+                    "Ornamental hedge",
+                    "Attracts butterflies and bees"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Lamiales",
+                    "family": "Verbenaceae",
+                    "genus": "Duranta",
+                    "species": "D. erecta"
+                },
+                "specialInfo": "Features beautiful purple flowers and toxic golden-yellow berries.",
+                "image": "/images/trees/synth_duranta_erecta.jpg"
+            }
+        },
+        {
+            "plant": "Bougainvillea",
+            "latitude": 12.923082633975232,
+            "longitude": 77.4993906819583,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bougainvillea",
+                "scientificName": "Bougainvillea glabra",
+                "benefits": [
+                    "Ornamental landscaping",
+                    "Air quality improvement"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Caryophyllales",
+                    "family": "Nyctaginaceae",
+                    "genus": "Bougainvillea",
+                    "species": "B. glabra"
+                },
+                "specialInfo": "The brilliant colors are actually modified leaves called bracts, not the flowers themselves.",
+                "image": "/images/trees/synth_bougainvillea_glabra.jpg"
+            }
+        },
+        {
+            "plant": "Jamun",
+            "latitude": 12.9238866113143,
+            "longitude": 77.50047460509269,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Jamun",
+                "scientificName": "Syzygium cumini",
+                "benefits": [
+                    "Controls blood sugar",
+                    "Treats digestive disorders"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Myrtaceae",
+                    "genus": "Syzygium",
+                    "species": "S. cumini"
+                },
+                "specialInfo": "Jamun fruit is notoriously astringent and temporarily stains the tongue a deep purple color when eaten.",
+                "image": "/images/trees/synth_syzygium_cumini.jpg"
+            }
+        },
+        {
+            "plant": "Insulin Plant",
+            "latitude": 12.92504091672482,
+            "longitude": 77.5008908637286,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Insulin Plant",
+                "scientificName": "Chamaecostus cuspidatus",
+                "benefits": [
+                    "Anti-diabetic properties",
+                    "Lowers blood sugar levels"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Zingiberales",
+                    "family": "Costaceae",
+                    "genus": "Chamaecostus",
+                    "species": "C. cuspidatus"
+                },
+                "specialInfo": "Consuming one leaf a day is a popular traditional remedy for diabetes management in India.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Giloy",
+            "latitude": 12.922203358779164,
+            "longitude": 77.49860417373031,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Giloy",
+                "scientificName": "Tinospora cordifolia",
+                "benefits": [
+                    "Immunity booster",
+                    "Treats chronic fever",
+                    "Improves digestion"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ranunculales",
+                    "family": "Menispermaceae",
+                    "genus": "Tinospora",
+                    "species": "T. cordifolia"
+                },
+                "specialInfo": "A climbing shrub whose stem is heavily used in Ayurvedic medicine, especially during dengue outbreaks.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Golden Dewdrop",
+            "latitude": 12.92447251664646,
+            "longitude": 77.50151490411334,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Golden Dewdrop",
+                "scientificName": "Duranta erecta",
+                "benefits": [
+                    "Ornamental hedge",
+                    "Attracts butterflies and bees"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Lamiales",
+                    "family": "Verbenaceae",
+                    "genus": "Duranta",
+                    "species": "D. erecta"
+                },
+                "specialInfo": "Features beautiful purple flowers and toxic golden-yellow berries.",
+                "image": "/images/trees/synth_duranta_erecta.jpg"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.92369464693033,
+            "longitude": 77.50143369526104,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Banyan Tree",
+            "latitude": 12.92416940185367,
+            "longitude": 77.50013356313548,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Banyan Tree",
+                "scientificName": "Ficus benghalensis",
+                "benefits": [
+                    "Bark is used to control cholesterol",
+                    "Dental health"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Rosales",
+                    "family": "Moraceae",
+                    "genus": "Ficus",
+                    "species": "F. benghalensis"
+                },
+                "specialInfo": "The national tree of India, known for its massive aerial roots.",
+                "image": "/images/trees/synth_ficus_benghalensis.jpg"
+            }
+        },
+        {
+            "plant": "Mango",
+            "latitude": 12.92338281860729,
+            "longitude": 77.49844892773464,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Mango",
+                "scientificName": "Mangifera indica",
+                "benefits": [
+                    "High in Vitamin C & A",
+                    "Leaves used for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Anacardiaceae",
+                    "genus": "Mangifera",
+                    "species": "M. indica"
+                },
+                "specialInfo": "Produces the 'king of fruits' and is highly revered in Indian culture.",
+                "image": "/images/trees/synth_mangifera_indica.jpg"
+            }
+        },
+        {
+            "plant": "Bermuda Grass",
+            "latitude": 12.924999512402698,
+            "longitude": 77.49892839189839,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Bermuda Grass",
+                "scientificName": "Cynodon dactylon",
+                "benefits": [
+                    "Juice used for bleeding disorders",
+                    "Rich in minerals"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Cynodon",
+                    "species": "C. dactylon"
+                },
+                "specialInfo": "Used across primary open lawns to manage surface water runoff.",
+                "image": "/images/trees/synth_cynodon_dactylon.jpg"
+            }
+        },
+        {
+            "plant": "Neem",
+            "latitude": 12.923479702388246,
+            "longitude": 77.50049424441585,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Neem",
+                "scientificName": "Azadirachta indica",
+                "benefits": [
+                    "Antifungal properties",
+                    "Dental health",
+                    "Pest repellent"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Sapindales",
+                    "family": "Meliaceae",
+                    "genus": "Azadirachta",
+                    "species": "A. indica"
+                },
+                "specialInfo": "In India, Neem is known as the 'Village Pharmacy'.",
+                "image": "/images/trees/synth_azadirachta_indica.jpg"
+            }
+        },
+        {
+            "plant": "Chiku",
+            "latitude": 12.925236670038283,
+            "longitude": 77.49993393773218,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Chiku",
+                "scientificName": "Manilkara zapota",
+                "benefits": [
+                    "Rich in dietary fiber",
+                    "Vitamins A and C"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Manilkara",
+                    "species": "M. zapota"
+                },
+                "specialInfo": "The tree produces chicle, a natural latex that was the original base for chewing gum.",
+                "image": "/images/trees/synth_manilkara_zapota.jpg"
+            }
+        },
+        {
+            "plant": "Amla",
+            "latitude": 12.924519651615912,
+            "longitude": 77.49861638757253,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Amla",
+                "scientificName": "Phyllanthus emblica",
+                "benefits": [
+                    "Extremely high Vitamin C",
+                    "Liver health",
+                    "Hair growth booster"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malpighiales",
+                    "family": "Phyllanthaceae",
+                    "genus": "Phyllanthus",
+                    "species": "P. emblica"
+                },
+                "specialInfo": "A single Amla fruit has more Vitamin C than several oranges combined.",
+                "image": "/images/trees/synth_phyllanthus_emblica.jpg"
+            }
+        },
+        {
+            "plant": "Hibiscus",
+            "latitude": 12.923693379670675,
+            "longitude": 77.50147851485347,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Hibiscus",
+                "scientificName": "Hibiscus rosa-sinensis",
+                "benefits": [
+                    "Lowers blood pressure",
+                    "Hair care properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Malvales",
+                    "family": "Malvaceae",
+                    "genus": "Hibiscus",
+                    "species": "H. rosa-sinensis"
+                },
+                "specialInfo": "The national flower of Malaysia, highly revered for its medicinal teas.",
+                "image": "/images/trees/synth_hibiscus_rosa-sinensis.jpg"
+            }
+        },
+        {
+            "plant": "Pride of India",
+            "latitude": 12.924017901145529,
+            "longitude": 77.49885073655648,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Pride of India",
+                "scientificName": "Lagerstroemia speciosa",
+                "benefits": [
+                    "Used in herbal tea for diabetes management"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Lythraceae",
+                    "genus": "Lagerstroemia",
+                    "species": "L. speciosa"
+                },
+                "specialInfo": "Spectacular pink to purple crinkly flowers cover the tree during the summer.",
+                "image": "/images/trees/synth_lagerstroemia_speciosa.jpg"
+            }
+        },
+        {
+            "plant": "Silver Oak",
+            "latitude": 12.923240316457985,
+            "longitude": 77.49882979180883,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Silver Oak",
+                "scientificName": "Grevillea robusta",
+                "benefits": [
+                    "Provides excellent shade",
+                    "Timber used for furniture"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Proteales",
+                    "family": "Proteaceae",
+                    "genus": "Grevillea",
+                    "species": "G. robusta"
+                },
+                "specialInfo": "Produces golden-orange flowers and fern-like foliage.",
+                "image": "/images/trees/synth_grevillea_robusta.jpg"
+            }
+        },
+        {
+            "plant": "Copper Pod",
+            "latitude": 12.923758151040571,
+            "longitude": 77.49950489083277,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Copper Pod",
+                "scientificName": "Peltophorum pterocarpum",
+                "benefits": [
+                    "Astringent properties",
+                    "Used for dysentery"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Peltophorum",
+                    "species": "P. pterocarpum"
+                },
+                "specialInfo": "Widely planted as an ornamental tree for its stunning yellow flowers.",
+                "image": "/images/trees/synth_peltophorum_pterocarpum.jpg"
+            }
+        },
+        {
+            "plant": "Gulmohar",
+            "latitude": 12.923502443551994,
+            "longitude": 77.49820550913469,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Gulmohar",
+                "scientificName": "Delonix regia",
+                "benefits": [
+                    "Leaves have antibacterial activity",
+                    "Bark is used for fever"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Delonix",
+                    "species": "D. regia"
+                },
+                "specialInfo": "Known for its flamboyant red and orange flowers blooming in summer.",
+                "image": "/images/trees/synth_delonix_regia.jpg"
+            }
+        },
+        {
+            "plant": "Frangipani",
+            "latitude": 12.92425483659745,
+            "longitude": 77.49922698653741,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Frangipani",
+                "scientificName": "Plumeria rubra",
+                "benefits": [
+                    "Relieves inflammation",
+                    "Essential oils for relaxation"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Apocynaceae",
+                    "genus": "Plumeria",
+                    "species": "P. rubra"
+                },
+                "specialInfo": "Flowers are highly fragrant at night to attract sphinx moths for pollination.",
+                "image": "/images/trees/synth_plumeria_rubra.jpg"
+            }
+        },
+        {
+            "plant": "Jamun",
+            "latitude": 12.924557057431924,
+            "longitude": 77.49896795883915,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Jamun",
+                "scientificName": "Syzygium cumini",
+                "benefits": [
+                    "Controls blood sugar",
+                    "Treats digestive disorders"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Myrtales",
+                    "family": "Myrtaceae",
+                    "genus": "Syzygium",
+                    "species": "S. cumini"
+                },
+                "specialInfo": "Jamun fruit is notoriously astringent and temporarily stains the tongue a deep purple color when eaten.",
+                "image": "/images/trees/synth_syzygium_cumini.jpg"
+            }
+        },
+        {
+            "plant": "Ixora",
+            "latitude": 12.925027715910382,
+            "longitude": 77.5012099430295,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Ixora",
+                "scientificName": "Ixora coccinea",
+                "benefits": [
+                    "Used for dysentery and ulcers in Ayurveda"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Ixora",
+                    "species": "I. coccinea"
+                },
+                "specialInfo": "Often associated with Hindu worship and used in traditional garlands.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Coconut Palm",
+            "latitude": 12.923025527297217,
+            "longitude": 77.50072004966923,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Coconut Palm",
+                "scientificName": "Cocos nucifera",
+                "benefits": [
+                    "Hydration",
+                    "Antioxidant properties"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Arecales",
+                    "family": "Arecaceae",
+                    "genus": "Cocos",
+                    "species": "C. nucifera"
+                },
+                "specialInfo": "Every part of the coconut tree is useful, earning it the title 'Tree of Life'.",
+                "image": "/images/trees/synth_cocos_nucifera.jpg"
+            }
+        },
+        {
+            "plant": "Gulmohar",
+            "latitude": 12.92533035813464,
+            "longitude": 77.49899066365002,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Gulmohar",
+                "scientificName": "Delonix regia",
+                "benefits": [
+                    "Leaves have antibacterial activity",
+                    "Bark is used for fever"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Fabales",
+                    "family": "Fabaceae",
+                    "genus": "Delonix",
+                    "species": "D. regia"
+                },
+                "specialInfo": "Known for its flamboyant red and orange flowers blooming in summer.",
+                "image": "/images/trees/synth_delonix_regia.jpg"
+            }
+        },
+        {
+            "plant": "Chiku",
+            "latitude": 12.922766334354982,
+            "longitude": 77.498194375684,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Chiku",
+                "scientificName": "Manilkara zapota",
+                "benefits": [
+                    "Rich in dietary fiber",
+                    "Vitamins A and C"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Ericales",
+                    "family": "Sapotaceae",
+                    "genus": "Manilkara",
+                    "species": "M. zapota"
+                },
+                "specialInfo": "The tree produces chicle, a natural latex that was the original base for chewing gum.",
+                "image": "/images/trees/synth_manilkara_zapota.jpg"
+            }
+        },
+        {
+            "plant": "Kadam",
+            "latitude": 12.923936567784502,
+            "longitude": 77.49837895001916,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Kadam",
+                "scientificName": "Neolamarckia cadamba",
+                "benefits": [
+                    "Used for blood-related diseases",
+                    "Fever reducer"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Gentianales",
+                    "family": "Rubiaceae",
+                    "genus": "Neolamarckia",
+                    "species": "N. cadamba"
+                },
+                "specialInfo": "Flowers are offered to deities in Hindu temples and signify the advent of monsoons.",
+                "image": "/images/trees/synth_neolamarckia_cadamba.jpg"
+            }
+        },
+        {
+            "plant": "Aloe Vera",
+            "latitude": 12.922838180490368,
+            "longitude": 77.50039720432746,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Aloe Vera",
+                "scientificName": "Aloe barbadensis",
+                "benefits": [
+                    "Soothes burns",
+                    "Improves digestive health",
+                    "Skin care"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Asparagales",
+                    "family": "Asphodelaceae",
+                    "genus": "Aloe",
+                    "species": "A. barbadensis"
+                },
+                "specialInfo": "The gel inside the leaves contains over 75 active constituents including vitamins, enzymes, and minerals.",
+                "image": "/images/placeholder.png"
+            }
+        },
+        {
+            "plant": "Tulsi",
+            "latitude": 12.925353583116793,
+            "longitude": 77.50081552780497,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Tulsi",
+                "scientificName": "Ocimum sanctum",
+                "benefits": [
+                    "Adaptogen",
+                    "Immune system booster",
+                    "Relieves cough and cold"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Magnoliopsida",
+                    "order": "Lamiales",
+                    "family": "Lamiaceae",
+                    "genus": "Ocimum",
+                    "species": "O. sanctum"
+                },
+                "specialInfo": "Deeply revered in Hinduism, often planted in courtyard centers.",
+                "image": "/images/trees/synth_ocimum_sanctum.jpg"
+            }
+        },
+        {
+            "plant": "Lemongrass",
+            "latitude": 12.923099091766272,
+            "longitude": 77.49896913418962,
+            "count": 1,
+            "is_synthetic": true,
+            "synthetic_info": {
+                "plant": "Lemongrass",
+                "scientificName": "Cymbopogon",
+                "benefits": [
+                    "Digestive aid",
+                    "Fever reducer",
+                    "Natural mosquito repellent"
+                ],
+                "taxonomy": {
+                    "kingdom": "Plantae",
+                    "phylum": "Tracheophyta",
+                    "class": "Liliopsida",
+                    "order": "Poales",
+                    "family": "Poaceae",
+                    "genus": "Cymbopogon",
+                    "species": "C. citratus"
+                },
+                "specialInfo": "Widely used in Asian cooking and herbal teas for its distinct citrus flavor.",
+                "image": "/images/trees/synth_cymbopogon.jpg"
+            }
+        }
+    ]
+}
